@@ -10,3 +10,9 @@
 
 
 
+# thinking-strategically
+
+> 在竞争性互动中，策略的本质是"向前展望，倒后推理"——预判对手反应，据此做出最优选择。
+
+**来源**：《策略思维》(Thinking Strategically) — Avinash K. Dixit & Barry J. Nalebuff, 1991  
+**技能包规模**：14 个子技能，覆盖博弈论核心框架
