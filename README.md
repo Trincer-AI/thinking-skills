@@ -1,7 +1,7 @@
 # thinking-skills
 
 
-## model-thinker
+## model-thinker 模型思维
 
 > 面对复杂世界，单一模型必定狭隘。必须同时掌握多个模型，用多模型交叉验证才能生成智慧。
 
@@ -10,7 +10,7 @@
 
 
 
-# thinking-strategically
+## thinking-strategically 策略思维
 
 > 在竞争性互动中，策略的本质是"向前展望，倒后推理"——预判对手反应，据此做出最优选择。
 
